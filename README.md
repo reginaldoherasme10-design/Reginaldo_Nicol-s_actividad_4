@@ -18,4 +18,6 @@ Aprendi a usar el ciclo for con condiciones independientes dentro del mismo cicl
 operador % es util para saber si un numero es divisible.
 
 Resultado
+
+
 <img width="326" height="210" alt="image" src="https://github.com/user-attachments/assets/10fa3f69-987c-41d3-b2ea-50b7566645a4" />
